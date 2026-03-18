@@ -1,3 +1,8 @@
+/*
+ * Please note: I am not using the cs50 library with its built-in functions.
+ * However, feel free to modify any part of this code to incorporate the cs50 directory if needed.
+ */
+
 #include <stdio.h>
 
 void print_row(int width, int height);
